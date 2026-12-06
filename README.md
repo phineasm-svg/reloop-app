@@ -1,9 +1,10 @@
-# reloop-app
-
 # ♻️ ReLoop
 **Arbiter Hacks V1 — Theme Track: Rethinking Waste**
 
 An interactive Python & Streamlit web application that prevents recycling contamination ("wish-cycling"), gives step-by-step recycling instructions for any everyday or household item, scrapes live DIY repair & upcycling guides, and tracks measurable landfill & CO₂ savings.
+
+## 🌐 Live App
+Try **ReLoop** live in your browser: `https://streamlit.app` *(replace with your link from share.streamlit.io)*
 
 ## ✨ Key Features
 - **Single-Item Triage & Step-by-Step Recycling Guides:** Instant sorting rules and 3-step preparation checklists for 30+ everyday and household items (`lightbulb`, `coffee cup`, `batteries`, `pizza box`, `ceramic mug`, `toaster`), plus smart material detection for any item in the world.
